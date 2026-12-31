@@ -1,11 +1,14 @@
 # hermes-mcp-bridge
 
-A **Streamable HTTP** MCP bridge between a self-hosted [Hermes](https://github.com/mickadoua) agent and a remote MCP client (Claude on the web or mobile, or any other compatible client), behind **Cloudflare Access**.
+Plug a self-hosted AI agent into Claude, on the web or on a phone, without opening a port and without letting the agent approve its own work.
+
+[Project page on dm-consulting.tech](https://www.dm-consulting.tech/en/open-source/hermes-mcp-bridge) · [The full story (in French)](https://www.dm-consulting.tech/fr/blog/brancher-agent-self-hosted-sur-claude) · [MIT](LICENSE)
+
+![No open port: requests from the Internet bounce off the server, only the tunnel to Claude goes through, after a Cloudflare Access check](docs/banner.svg)
+
+A **Streamable HTTP** MCP bridge between a self-hosted Hermes agent and a remote MCP client (Claude on the web or mobile, or any other compatible client), behind **Cloudflare Access**.
 
 Two constraints define it, and they pull in opposite directions: expose nothing to the Internet, and give no automated process the rights it would need to do real damage.
-
-> The full account of getting this into production, including the five walls hit along the way (in French):
-> [Brancher un agent self-hosted sur Claude sans lui donner les clés de la maison](https://dm-consulting.tech/fr/blog/brancher-agent-self-hosted-sur-claude).
 
 ## What it does
 
